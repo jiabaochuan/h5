@@ -1,0 +1,14 @@
+# 依赖
+node_modules/
+
+# 构建产物（npm run build 生成，可随时重建）
+dist/
+
+# OhMyGame 编辑器内部数据（附件、媒体、插件、画布工作区）
+.ohmygame/
+canvas/
+ohmygame.json
+
+# 系统与编辑器杂项
+.DS_Store
+*.log
